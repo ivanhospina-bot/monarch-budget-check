@@ -15,6 +15,8 @@ Required environment variables:
   GMAIL_APP_PASSWORD     (Gmail App Password, NOT the regular account password)
   REPORT_TO              (optional, defaults to GMAIL_ADDRESS)
 """
+from __future__ import annotations
+
 import asyncio
 import os
 import smtplib
