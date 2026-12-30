@@ -5,3 +5,4 @@ session.json
 credentials.env
 .env
 .env.local
+run.log
